@@ -1,0 +1,15 @@
+# Ignore all local text and markdown files in the root directory
+/*.txt
+/*.md
+
+# Except for the README
+!/README.md
+
+# Python & Backend ignores
+backend/venv/
+backend/__pycache__/
+**/*.pyc
+backend/recruitment_sim.db
+
+# Standard macOS/OSX ignores (just in case)
+.DS_Store
